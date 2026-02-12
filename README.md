@@ -1,98 +1,136 @@
-# 👋 Hi, I’m Taoufik Kehal
+👋 Hi, I’m Taoufik Kehal
 
-**Data Analyst & Recovery Risk Specialist**  
-Python • Power BI • Data Science • Java & Spring Boot (in progress)
+AI Engineer | Production ML Systems | Financial Risk Optimization
 
----
+Python • Machine Learning • Risk Modeling • Decision Systems • Java (in progress)
 
-## 🚀 About Me
+🚀 About Me
 
-I am a data-driven professional with a background in **recovery risk analysis** and **financial decision support**, currently transitioning toward **AI-powered and backend systems**.
+I design and build production-oriented machine learning systems for financial risk optimization.
 
-I hold a **Master’s degree in Computer Science (2010)** and I am currently enrolled in a **Master’s program in Data Science & Artificial Intelligence (SDIA)**.  
-Professionally, I work as **Head of Recovery Assets**, where I design and use analytical tools to assess **non-recovery risk**, optimize strategies, and support business decisions.
+With a Master’s degree in Computer Science (2010) and current studies in Data Science & Artificial Intelligence (SDIA), I focus on transforming structured financial data into deployable, decision-driven AI systems.
 
-My current focus is on **building end-to-end systems** that combine:
-- Data analysis & machine learning
-- Backend development with **Java & Spring Boot**
-- Real-world risk and scoring use cases
+As Head of Recovery Assets, I operate at the intersection of:
 
----
+Financial risk assessment
 
-## 🧠 What I’m Working On
+Operational recovery strategy
 
-- 📊 **Recovery Risk Scoring Systems**
-  - Predicting probability of non-recovery
-  - Feature engineering from financial & behavioral data
-  - Model evaluation and explainability
+Data-driven decision support
 
-- 🤖 **AI & Machine Learning Foundations**
-  - Supervised learning (regression, classification)
-  - Model evaluation and data pipelines
-  - Practical use cases over theoretical demos
+Machine learning–based prioritization
 
-- ☕ **Java & Backend Development**
-  - Java fundamentals & modern Java
-  - Spring Boot REST APIs
-  - Designing scalable, clean architectures for data-driven systems
+My objective is to bridge AI modeling and real-world system deployment, building solutions that move from data → model → API → optimization dashboard.
 
----
+🏆 Open Source Contribution
 
-## 🛠️ Technical Skills
+✅ Merged contribution to scikit-learn
 
-### Data & Analytics
-- Python (pandas, NumPy, scikit-learn)
-- Power BI (dashboards, KPIs, decision support)
-- SQL
-- Exploratory Data Analysis
-- Risk & scoring models
+Fixed documentation issue (PR #33259)
 
-### Machine Learning
-- Regression & classification
-- Feature engineering
-- Model evaluation
-- Practical ML pipelines
+Worked through review process and CI validation
 
-### Backend & Engineering
-- Java (learning & practicing)
-- Spring Boot (REST APIs)
-- Git & GitHub
-- System design fundamentals
+Experience with collaborative Git workflow and maintainers
 
----
+🧠 Core Focus Areas
+🔹 Production ML Systems
 
-## 📂 Featured Projects (in progress)
+End-to-end ML pipelines
 
-- **Recovery Risk Scoring System**
-  - End-to-end project: data → model → API
-  - Real business-inspired use case
-  - Python + Java/Spring integration
+Logistic regression & tree-based models
 
-- **Data Analysis & ML Notebooks**
-  - Practical datasets
-  - Clean, explainable workflows
+Model validation (ROC, precision-recall, calibration)
 
-(Projects will be added and expanded progressively.)
+API-based model serving
 
----
+Data → Model → Deployment architecture
 
-## 🎯 Career Objective
+Monitoring & performance tracking
 
-I aim to evolve into a **Data / AI Engineer or Backend Engineer** capable of:
-- Designing intelligent decision systems
-- Bridging data science and software engineering
-- Building solutions with real operational impact
+🔹 Financial Risk Optimization
 
-I am especially interested in **data-driven backend systems**, **AI foundations**, and **risk modeling**.
+Non-recovery probability modeling
 
----
+Risk segmentation & prioritization
 
-## 📫 Let’s Connect
+Expected recovery value calculation
 
-- 💼 LinkedIn: https://www.linkedin.com/in/taoufik-kehal/
-- 📧 Email: tfkkehal@gmail.com
+Strategy optimization for recovery operations
 
----
+Explainable scoring systems for operational trust
 
-⭐ If you’re a recruiter, engineer, or data professional:  
-feel free to explore my repositories or reach out for collaboration or discussion.
+📂 Flagship Project (In Progress)
+🔹 Recovery Risk Scoring & Optimization System
+
+An end-to-end production-style architecture:
+
+Structured financial & behavioral data ingestion
+
+Feature engineering pipeline
+
+Logistic regression baseline model
+
+REST API for real-time scoring
+
+Risk band classification (Low / Medium / High)
+
+Risk Optimization Dashboard for strategic decision-making
+
+The dashboard provides:
+
+Portfolio risk distribution
+
+Exposure by risk band
+
+Expected recovery estimation
+
+Recovery rate vs predicted probability
+
+Strategy-oriented KPIs for management
+
+This project demonstrates how AI can drive operational financial optimization.
+
+🛠 Technical Stack
+Data & Machine Learning
+
+Python (pandas, NumPy, scikit-learn)
+
+SQL
+
+Feature engineering
+
+Model evaluation & validation
+
+Visualization & Decision Support
+
+Power BI (executive dashboards, KPIs, portfolio analysis)
+
+Backend & Engineering
+
+Java (learning & practicing)
+
+Spring Boot (REST APIs)
+
+Git & GitHub
+
+Clean architecture fundamentals
+
+🎯 Career Direction
+
+I am evolving toward roles such as:
+
+AI Engineer
+
+Production ML Engineer
+
+Financial Risk Data Engineer
+
+Focused on building scalable, explainable AI systems for risk-sensitive domains.
+
+📫 Connect With Me
+
+💼 LinkedIn: https://www.linkedin.com/in/taoufik-kehal/
+
+📧 Email: tfkkehal@gmail.com
+
+⭐ If you are interested in AI-driven financial systems, production ML architectures, or risk modeling, feel free to explore my repositories or reach out.
