@@ -1,136 +1,119 @@
-👋 Hi, I’m Taoufik Kehal
+# 👋 Hi, I’m Taoufik Kehal
 
-AI Engineer | Production ML Systems | Financial Risk Optimization
+## AI Engineer | Production ML Systems | Financial Risk Optimization
 
-Python • Machine Learning • Risk Modeling • Decision Systems • Java (in progress)
+**Python • Machine Learning • Risk Modeling • Decision Systems • Java (in progress)**
 
-🚀 About Me
+---
 
-I design and build production-oriented machine learning systems for financial risk optimization.
+## 🚀 About Me
 
-With a Master’s degree in Computer Science (2010) and current studies in Data Science & Artificial Intelligence (SDIA), I focus on transforming structured financial data into deployable, decision-driven AI systems.
+I design and build **production-oriented machine learning systems for financial risk optimization**.
 
-As Head of Recovery Assets, I operate at the intersection of:
+With a Master’s degree in Computer Science (2010) and current studies in **Data Science & Artificial Intelligence (SDIA)**, I focus on transforming structured financial data into **deployable, decision-driven AI systems**.
 
-Financial risk assessment
+As **Head of Recovery Assets**, I operate at the intersection of:
 
-Operational recovery strategy
+- Financial risk assessment  
+- Operational recovery strategy  
+- Data-driven decision support  
+- Machine learning–based prioritization  
 
-Data-driven decision support
+My objective is to bridge **AI modeling and real-world system deployment**, building solutions that move from **data → model → API → optimization dashboard**.
 
-Machine learning–based prioritization
+---
 
-My objective is to bridge AI modeling and real-world system deployment, building solutions that move from data → model → API → optimization dashboard.
+## 🏆 Open Source Contribution
 
-🏆 Open Source Contribution
+- ✅ Merged contribution to **scikit-learn**
+  - Fixed documentation issue (PR #33259)
+  - Worked through review process and CI validation
+  - Experience with collaborative Git workflow and maintainers
 
-✅ Merged contribution to scikit-learn
+---
 
-Fixed documentation issue (PR #33259)
+## 🧠 Core Focus Areas
 
-Worked through review process and CI validation
+### 🔹 Production ML Systems
 
-Experience with collaborative Git workflow and maintainers
+- End-to-end ML pipelines  
+- Logistic regression & tree-based models  
+- Model validation (ROC, precision-recall, calibration)  
+- API-based model serving  
+- Data → Model → Deployment architecture  
+- Monitoring & performance tracking  
 
-🧠 Core Focus Areas
-🔹 Production ML Systems
+### 🔹 Financial Risk Optimization
 
-End-to-end ML pipelines
+- Non-recovery probability modeling  
+- Risk segmentation & prioritization  
+- Expected recovery value calculation  
+- Strategy optimization for recovery operations  
+- Explainable scoring systems for operational trust  
 
-Logistic regression & tree-based models
+---
 
-Model validation (ROC, precision-recall, calibration)
+## 📂 Flagship Project (In Progress)
 
-API-based model serving
-
-Data → Model → Deployment architecture
-
-Monitoring & performance tracking
-
-🔹 Financial Risk Optimization
-
-Non-recovery probability modeling
-
-Risk segmentation & prioritization
-
-Expected recovery value calculation
-
-Strategy optimization for recovery operations
-
-Explainable scoring systems for operational trust
-
-📂 Flagship Project (In Progress)
-🔹 Recovery Risk Scoring & Optimization System
+### 🔹 Recovery Risk Scoring & Optimization System
 
 An end-to-end production-style architecture:
 
-Structured financial & behavioral data ingestion
-
-Feature engineering pipeline
-
-Logistic regression baseline model
-
-REST API for real-time scoring
-
-Risk band classification (Low / Medium / High)
-
-Risk Optimization Dashboard for strategic decision-making
+- Structured financial & behavioral data ingestion  
+- Feature engineering pipeline  
+- Logistic regression baseline model  
+- REST API for real-time scoring  
+- Risk band classification (Low / Medium / High)  
+- Risk Optimization Dashboard for strategic decision-making  
 
 The dashboard provides:
 
-Portfolio risk distribution
+- Portfolio risk distribution  
+- Exposure by risk band  
+- Expected recovery estimation  
+- Recovery rate vs predicted probability  
+- Strategy-oriented KPIs for management  
 
-Exposure by risk band
+This project demonstrates how AI can drive **operational financial optimization**.
 
-Expected recovery estimation
+---
 
-Recovery rate vs predicted probability
+## 🛠 Technical Stack
 
-Strategy-oriented KPIs for management
+### Data & Machine Learning
+- Python (pandas, NumPy, scikit-learn)
+- SQL
+- Feature engineering
+- Model evaluation & validation
 
-This project demonstrates how AI can drive operational financial optimization.
+### Visualization & Decision Support
+- Power BI (executive dashboards, KPIs, portfolio analysis)
 
-🛠 Technical Stack
-Data & Machine Learning
+### Backend & Engineering
+- Java (learning & practicing)
+- Spring Boot (REST APIs)
+- Git & GitHub
+- Clean architecture fundamentals
 
-Python (pandas, NumPy, scikit-learn)
+---
 
-SQL
-
-Feature engineering
-
-Model evaluation & validation
-
-Visualization & Decision Support
-
-Power BI (executive dashboards, KPIs, portfolio analysis)
-
-Backend & Engineering
-
-Java (learning & practicing)
-
-Spring Boot (REST APIs)
-
-Git & GitHub
-
-Clean architecture fundamentals
-
-🎯 Career Direction
+## 🎯 Career Direction
 
 I am evolving toward roles such as:
 
-AI Engineer
+- AI Engineer  
+- Production ML Engineer  
+- Financial Risk Data Engineer  
 
-Production ML Engineer
+Focused on building **scalable, explainable AI systems for risk-sensitive domains**.
 
-Financial Risk Data Engineer
+---
 
-Focused on building scalable, explainable AI systems for risk-sensitive domains.
+## 📫 Connect With Me
 
-📫 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/taoufik-kehal/
+- 📧 Email: tfkkehal@gmail.com
 
-💼 LinkedIn: https://www.linkedin.com/in/taoufik-kehal/
-
-📧 Email: tfkkehal@gmail.com
+---
 
 ⭐ If you are interested in AI-driven financial systems, production ML architectures, or risk modeling, feel free to explore my repositories or reach out.
