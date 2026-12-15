@@ -1,6 +1,6 @@
 ## Hi, I'm Taoufik 
 
-**Data Scientist · MLOps & Agentic AI** — building AI systems for insurance, credit and debt recovery.
+**AI Engineer | MLOps & Agentic AI** — building AI systems for insurance, credit and debt recovery.
 
 
 - Currently building **agentic AI for automated financial health scoring**
